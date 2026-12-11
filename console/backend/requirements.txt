@@ -1,0 +1,7 @@
+# Python 3.10+. The live view watchdog reads uvicorn's transport from the ASGI send callable,
+# so keep uvicorn pinned and re-test live view before upgrading it.
+fastapi==0.165.0
+starlette==1.10.0
+uvicorn[standard]==0.55.0
+# console_window.py uses the system python3 with PyGObject and WebKitGTK 4.1
+# (Ubuntu: python3-gi gir1.2-webkit2-4.1), not this venv.
