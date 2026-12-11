@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend build
+node_modules/
+console/frontend/dist/
+
+# Local config and secrets
+.env
+*.env.local
+console.env
+
+# Runtime output
+*.log
+state.json
+*.mp4
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Backups
+*.bak*
